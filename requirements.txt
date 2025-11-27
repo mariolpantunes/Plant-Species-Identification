@@ -1,0 +1,12 @@
+# Required dependencies for running the Detectron2 scripts
+#
+# Note: Detectron2 itself requires PyTorch (torch) and torchvision.
+# The exact versions depend on your CUDA setup.
+#
+# Install Detectron2 by following the official guide:
+# https://github.com/facebookresearch/detectron2/blob/main/INSTALL.md
+#
+# Other Python Dependencies:
+opencv-python==4.9.0.80
+numpy==1.26.4
+json-stream
